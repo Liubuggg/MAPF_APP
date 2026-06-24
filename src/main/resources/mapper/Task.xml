@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.example.student_innovation.mapper.TaskMapper">
+    <insert id="insert"  useGeneratedKeys="true" keyProperty="id">
+        insert into student_innovation.Tasks(creator_id, sender_name, sender_contact, pickup_location, receiver_name, receiver_contact, delivery_location, weight, item_id, create_time, update_time, vehicle_id,is_finished) VALUES
+        (#{creatorId},#{senderName},#{senderContact},#{pickupLocation},#{receiverName},#{receiverContact},#{deliveryLocation},#{weight},#{itemId},#{createTime},#{updateTime},#{vehicleId},0)
+    </insert>
+</mapper>
